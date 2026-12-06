@@ -194,6 +194,7 @@ export default function DashboardPage() {
       } else {
         await apiClient(CONFIG.ENDPOINTS.PRODUCTS, {
           method: "POST",
+          requiresAuth: true,
           body: JSON.stringify(body),
         });
         setSuccess("Product created successfully.");
